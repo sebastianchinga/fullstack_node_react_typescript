@@ -1,0 +1,20 @@
+{
+    "compilerOptions": {
+        "outDir": "./dist", // donde irán los archivos compilados
+        "rootDir": "./src", // carpeta raíz
+        "lib": ["ESNext", "DOM"],
+        // Para trabajar con POO
+        "target": "esnext",
+        "module": "nodenext",
+        "moduleResolution": "nodenext",
+        "strict": false, // si ts sea estricto
+        "sourceMap": true,
+        "esModuleInterop": true, // importar libs que tengan common js
+        "declaration": true,
+        // Para hacer uso de los decoradores
+        "experimentalDecorators": true,
+        "emitDecoratorMetadata": true
+    },
+    // Archivos a incluir en la compilacion
+    "include": ["src/**/*.ts"]
+}
